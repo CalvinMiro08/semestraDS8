@@ -1,0 +1,37 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+
+# Entornos virtuales
+venv/
+.venv/
+env/
+
+# Variables y credenciales
+.env
+.env.*
+!.env.example
+secrets.py
+credentials.json
+
+# Base de datos
+*.sqlite3
+*.db
+*.dump
+
+# Respaldos MongoDB
+*.json
+
+# Archivos temporales
+*.log
+*.tmp
+.DS_Store
+Thumbs.db
+
+# IDE
+.idea/
+.vscode/
+
+# Archivos del sistema
+desktop.ini
